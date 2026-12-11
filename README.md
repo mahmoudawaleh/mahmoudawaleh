@@ -1,40 +1,40 @@
-# Mahmoud Awaleh
+![Mahmoud Awaleh — Digital architecture, governance and GovTech](assets/m2-profile-header.svg)
 
-### Digital Architect · Governance Systems · GovTech · Institutional Design
+**Independent digital architecture · Institutional design · GovTech**
 
-I design and build digital systems that turn institutional knowledge, public services, and complex ideas into usable, trustworthy infrastructure.
+I explore how technology can make institutional knowledge easier to preserve, understand and use. My work brings together product design, research, communications and software.
 
-My work sits at the intersection of governance, product strategy, communications, software, data, and institutional design. I am based in Hargeisa, Republic of Somaliland, and work independently while developing selected products and initiatives through M2 Creative & Consulting.
+[Portfolio](https://m2awaleh.vercel.app/) · [M2 Creative & Consulting](https://github.com/m2creativeplus)
 
-## Focus
-
-- **Digital public infrastructure** — institutional records, public-service workflows, trusted information and operational systems.
-- **Product and systems design** — translating complex requirements into usable, documented digital products.
-- **Quality engineering** — UX/UI review, frontend and backend QA, data quality, security checks and release evidence.
-- **Research and institutional strategy** — evidence-led analysis, standards, governance and implementation planning.
+---
 
 ## Selected work
 
-- **Kaltirsi / Dabshid** — digital calendar and cultural-knowledge project. [Open the live application](https://dabshid-calendar-v3.vercel.app/).
-- **Personal portfolio** — selected work, research and professional background. [Open portfolio](https://m2awaleh.vercel.app/).
-- **M2 Creative & Consulting** — independent venture studio and institutional design practice. [GitHub organization](https://github.com/m2creativeplus).
+| Project | Purpose | Explore |
+| :--- | :--- | :--- |
+| **Kaltirsi / Dabshid** | Digital exploration of Somali calendar and cultural knowledge. | [Application](https://dabshid-calendar-v3.vercel.app/) |
+| **Digital Authority Builder** | Public repository for exploring digital institutional systems. | [Repository](https://github.com/mahmoudawaleh/digital-authority-builder) |
+| **Personal portfolio** | Professional identity, selected work and research. | [Website](https://m2awaleh.vercel.app/) · [Source](https://github.com/mahmoudawaleh/Mahmoud-Awaleh-Portfolio-lk) |
 
-Project status is stated carefully: a live demo does not by itself establish production readiness, adoption, certification or institutional deployment. Concepts, prototypes, research and production systems are distinguished in project documentation.
+Project links are provided for exploration. Institutional adoption, production readiness and impact are not implied.
 
-## Principles
+## Areas of practice
 
-- Evidence before claims.
-- Useful systems over decorative demos.
-- Clear architecture, reproducible setup and maintainable code.
-- Privacy, security, accessibility and data integrity by design.
-- Accurate representation of the Republic of Somaliland and its institutions.
-- Open-source reuse with respect for licenses and attribution.
+**01 / Institutions** — governance systems, public-service design, institutional knowledge and records.
 
-## Connect
+**02 / Products** — information architecture, interface design, software and data systems.
 
-- [Portfolio](https://m2awaleh.vercel.app/)
-- [GitHub](https://github.com/mahmoudawaleh)
-- [M2 Creative & Consulting](https://github.com/m2creativeplus)
-- [LinkedIn](https://linkedin.com/in/mahmoudawaleh)
-- [X](https://x.com/mahmoudawaleh)
+**03 / Quality** — accessibility, testing, documentation, security and data integrity.
 
+**04 / Research** — cultural knowledge, international benchmarks and evidence-led design.
+
+## Working principles
+
+- Make complex information understandable.
+- Prefer useful, maintainable systems over decorative demonstrations.
+- Document decisions, limitations and evidence.
+- Respect privacy, accessibility and open-source licenses.
+
+---
+
+*Designing systems. Strengthening institutions.*
